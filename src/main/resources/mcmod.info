@@ -1,0 +1,11 @@
+[
+  {
+    "modid": "simpleplatform",
+    "name": "Simple Platform",
+    "description": "按区块生成带边缘的平台，支持撤销。输入 /platform 查看用法。",
+    "version": "1.1.1",
+    "mcversion": "1.12.2",
+    "authorList": ["Simple Platform"],
+    "dependencies": []
+  }
+]
